@@ -1,0 +1,27 @@
+/* ============================
+   Replace ERPNext Desk Logo
+   ============================ */
+.navbar-brand img {
+    content: url("/assets/key/images/company_logo.svg") !important;
+    height: 28px !important;
+    width: auto !important;
+    object-fit: contain !important;
+}
+
+/* ============================
+   Replace Login Page Logo
+   ============================ */
+.web-logo img,
+.standard-login .login-logo {
+    content: url("/assets/key/images/company_logo.svg") !important;
+    height: 70px !important;
+    width: auto !important;
+    object-fit: contain !important;
+}
+
+/* ============================
+   Replace Website Logo (if web pages used)
+   ============================ */
+.navbar-brand > img {
+    content: url("/assets/key/images/company_logo.svg") !important;
+}

@@ -1,9 +1,36 @@
+
 app_name = "key"
 app_title = "key"
 app_publisher = "raju"
 app_description = "this app provides the all required changes in the erpnext"
 app_email = "rajuyadavnomula1729@gmail.com"
 app_license = "mit"
+
+
+
+# 👉 Add your fixtures below this line
+fixtures = [
+    {"dt": "Custom Field"},
+    {"dt": "Client Script"},
+    {"dt": "Property Setter"},
+    {"dt": "Workflow"},
+    {"dt": "Workflow State"},
+    {"dt": "Workflow Action"}
+]
+
+
+
+
+doc_events = {
+    "Supplier Quotation": {
+        "before_save": "key.api.auto_fill_department.auto_fill_department"
+    }
+}
+
+
+app_include_css = "/assets/key/css/custom.css"
+
+
 
 # Apps
 # ------------------
